@@ -1,0 +1,5 @@
+{
+  "name": "Structural Design Cost Calculator",
+  "description": "An advanced calculator to determine the minimum cost for structural engineering design projects based on various parameters and coefficients.",
+  "requestFramePermissions": []
+}
