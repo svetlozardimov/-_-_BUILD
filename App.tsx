@@ -57,9 +57,8 @@ export default function App() {
   }, []);
   
   const handleReset = useCallback(() => {
-    if (window.confirm("Сигурни ли сте, че искате да изчистите всички полета?")) {
-      setFormState(INITIAL_FORM_STATE);
-    }
+    setFormState({ ...INITIAL_FORM_STATE });
+    window.scrollTo({ top: 0, behavior: 'smooth' });
   }, []);
 
   const handleFileLoad = useCallback((event: React.ChangeEvent<HTMLInputElement>) => {

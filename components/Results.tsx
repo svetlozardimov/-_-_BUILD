@@ -63,9 +63,9 @@ const Results: React.FC<ResultsProps> = ({ result, formState, onPrint, onExport 
         <p className={`text-4xl md:text-5xl font-bold ${error ? 'text-red-500' : 'text-green-600 dark:text-green-400'}`}>
           {formatPrice()}
         </p>
-        <div className="bg-white dark:bg-bunker-800/50 p-4 rounded-lg text-left font-mono text-sm text-bunker-700 dark:text-bunker-300 min-h-[120px] overflow-x-auto">
+        <div className={`bg-white dark:bg-bunker-800/50 p-4 rounded-lg text-left font-mono text-sm text-bunker-700 dark:text-bunker-300 min-h-[120px] overflow-x-auto ${error ? 'flex items-center justify-center' : ''}`}>
           {error ? (
-            <div className="text-red-500 font-semibold flex items-center justify-center h-full">{log.join('\n')}</div>
+            <div className="text-red-500 font-semibold text-center whitespace-pre-wrap">{log.join('\n')}</div>
           ) : (
             <div className="space-y-3">{formatLog(log)}</div>
           )}
